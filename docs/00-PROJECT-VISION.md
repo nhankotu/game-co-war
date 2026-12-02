@@ -1,0 +1,4 @@
+# Tầm nhìn — 02/12/2026
+Game chiến thuật quốc gia online, bàn cờ sống; mục tiêu prototype 7 ngày, chơi cùng bạn bè, đồ họa tối giản. Người chơi lãnh đạo quốc gia, không điều từng lính.
+Yêu cầu chủ dự án: bản đồ vùng giáp ranh, tài nguyên khác nhau, kinh tế và quân sự, BOT trung lập, địa hình, hậu cần; quân hành quân có thời gian, bí mật/công khai; ngoại giao qua chat/sứ giả, trao đổi tài nguyên lấy hòa ước hoặc phối hợp; hạn chế đánh hội đồng; tranh cùng đất phải vượt tổng sức mạnh phòng thủ và đối thủ cạnh tranh. Có giai đoạn đầu phát triển trước PvP.
+Định hướng đã đồng ý nghiên cứu tiếp: real-time kết hợp chu kỳ phân xử. Không sao chép nguyên bộ luật game khác; chưa chứng minh độc đáo tuyệt đối. Thành công khi 4 người chơi hết ván, hiểu kết quả, có lựa chọn ngoài dồn quân, quốc gia nhỏ vẫn có giá trị.

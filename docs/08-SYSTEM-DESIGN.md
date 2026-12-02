@@ -1,0 +1,5 @@
+# Kiến trúc online — đề xuất
+React/TypeScript/Vite/SVG/Zustand; Node.js/Express/Socket.IO; SQLite nếu cần lưu bền; Vitest/Playwright. Monolith một server phục vụ web/socket. Không Unity, microservice, Kafka/RabbitMQ. Hosting Render/VPS hỗ trợ WebSocket, SQLite cần đĩa bền vững; kiểm tra giá/giới hạn trước deploy.
+Module shared/types, engine pure reducer/advance, server room/session/scheduler/queue/persistence/visibility, client map/resources/orders/diplomacy/logs, simulator, tests. Clock injectable để replay.
+Room lobby/running/finished; server authoritative. Mã phòng/nickname/token reconnect khó đoán; host không sửa state tùy ý. Queue tuần tự mỗi room, tick không chồng, catch-up giới hạn. Snapshot + event log/command id; nếu chưa persistence phải ghi rõ restart mất ván.
+Validate schema, ownership, adjacency, phase, tiền/quân, cooldown/treaty; idempotency, rate limit chat/lệnh; không tin client clock. Projection riêng từng người; không gửi bí mật rồi ẩn CSS. Escape chat, không log token; room isolation.
